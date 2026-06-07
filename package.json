@@ -1,0 +1,8 @@
+{
+  "name": "napcat-qq-manager",
+  "version": "1.0.0",
+  "description": "NapCat QQ 机器人管理面板",
+  "scripts": {
+    "start": "echo 'Use Docker to run NapCat'"
+  }
+}
